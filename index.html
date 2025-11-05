@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Management App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Task Management App</h1>
+
+  <!-- Input Section -->
+  <div class="task-input">
+    <input type="text" id="taskName" placeholder="Enter task name">
+    <input type="text" id="category" placeholder="Enter category">
+    <input type="date" id="deadline">
+    <select id="status">
+      <option value="In Progress">In Progress</option>
+      <option value="Completed">Completed</option>
+    </select>
+    <button id="addTaskBtn">Add Task</button>
+  </div>
+
+  <!-- Filter Section -->
+  <div class="filters">
+    <select id="filterStatus">
+      <option value="All">All</option>
+      <option value="In Progress">In Progress</option>
+      <option value="Completed">Completed</option>
+      <option value="Overdue">Overdue</option>
+    </select>
+
+    <select id="filterCategory">
+      <option value="All">All</option>
+    </select>
+
+    <button id="applyFilter">Apply Filter</button>
+    <button id="clearFilter">Clear Filter</button>
+    <button id="clearAll">Clear All Tasks</button>
+
+  </div>
+
+  <!-- Display Area -->
+  <div id="taskList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
